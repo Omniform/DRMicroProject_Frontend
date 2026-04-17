@@ -46,8 +46,8 @@
         <tr v-for="(album, index) in albums" :key="index">
           <td>{{ album.title }}</td>
           <td>{{ album.artist }}</td>
-          <td>{{ album.duration }}</td>
-          <td>{{ album.publicationYear }}</td>
+          <td>{{ album.length_seconds }}</td>
+          <td>{{ album.release_year }}</td>
         </tr>
       </tbody>
     </table>
